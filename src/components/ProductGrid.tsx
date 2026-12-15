@@ -116,7 +116,7 @@ const getProductImage = (product: Product) => {
   if (n.includes('oximeter')) return '/oximeter.jpg';
 
   if (n.includes('walker')) return '/walker.jpg';
-  if (n.includes('crutch')) return '/crutch.jpg';
+  if (n.includes('crutch')) return '/crutch.jpeg';
   if (n.includes('wheelchair')) return '/wheelchair.jpg';
 
   if (n.includes('knee')) return '/kneebrace.jpg';
